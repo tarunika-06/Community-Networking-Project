@@ -1,0 +1,22 @@
+{
+  "name": "community-platform-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Community Networking and Events Discovery Platform - React frontend",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 8081"
+  },
+  "dependencies": {
+    "lucide-react": "^0.454.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}

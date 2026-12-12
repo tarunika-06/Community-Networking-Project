@@ -1,0 +1,17 @@
+# --- Java / Maven ---
+target/
+*.class
+
+# --- IDE / OS ---
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# --- Logs ---
+*.log
+
+# --- File-backed H2 dev database (profile h2-file) ---
+data/
+*.mv.db
+*.trace.db
